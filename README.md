@@ -1,9 +1,9 @@
 # APNOMART | Sales Performance Dashboard
 
 ## Project Overview
-An interactive Sales Performance Dashboard developed using Microsoft Power BI to analyze sales, profitability, and business performance across different categories and regions.
+An interactive Sales Performance Dashboard developed using Microsoft Power BI to analyze sales, profitability, and business performance across different product categories and regions.
 
-The dashboard helps understand business performance through interactive visualizations and filters.
+The dashboard provides business insights through interactive visualizations, KPI cards, and filters.
 
 ## Objectives
 - Analyze overall sales and profit performance.
@@ -17,6 +17,10 @@ The dashboard helps understand business performance through interactive visualiz
 - Power Query
 - DAX (Data Analysis Expressions)
 - Data Visualization
+
+## Dashboard Preview
+
+![APNOMART Sales Performance Dashboard](dashboard-images/dashboard.png)
 
 ## Dashboard Features
 
@@ -40,25 +44,22 @@ The dashboard helps understand business performance through interactive visualiz
 ## Dataset
 The project uses the APNOMART sales dataset containing sales transactions, product categories, regions, customer information, quantities, discounts, and profit.
 
-## Key Insights
-- Total Sales: ₹16.26M
-- Total Profit: ₹4.42M
-- Total Orders: 1K
-- Profit Margin: 27.18%
+## Key Performance Metrics
+| Metric | Value |
+|---|---:|
+| Total Sales | ₹16.26M |
+| Total Profit | ₹4.42M |
+| Total Orders | 1,200 |
+| Profit Margin | 27.18% |
 
 ## Project Files
-- `.pbix` – Power BI dashboard file.
-- `data/` – Dataset used in the project.
-- `dashboard-images/` – Dashboard preview.
+- `APNOMART_Sales_Performance.pbix` – Power BI dashboard file.
+- `Insights.pdf` – Business insights and strategic recommendation.
+- `dashboard-images/` – Dashboard screenshot.
 
 ## How to Use
-1. Download the `.pbix` file.
+1. Download the `.pbix` file from this repository.
 2. Open it using Microsoft Power BI Desktop.
 3. Explore the dashboard using the interactive slicers.
 
-## Author
-Shubh Sarna
-
----
-
-*This project was created as part of my data analytics learning journey.*
+##
